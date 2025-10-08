@@ -1,102 +1,84 @@
+"use client";
+import React from "react";
 import Image from "next/image";
 
-export default function Home() {
+export default function Page() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              src/app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <div className="min-h-screen bg-gradient-to-b from-purple-800 via-pink-600 to-indigo-700 text-white font-sans">
+      {/* Header */}
+      <header className="text-center py-10">
+        <h1 className="text-5xl font-extrabold text-yellow-300 drop-shadow-lg animate-pulse">
+          ✨ Magic Library ✨
+        </h1>
+        <p className="text-lg mt-2">By Samra Manak</p>
+      </header>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      {/* Home Section */}
+      <section className="text-center px-6 py-10">
+        <h2 className="text-3xl font-semibold mb-4">Welcome to the World of Magic Books</h2>
+        <p className="max-w-2xl mx-auto mb-8">
+          Step into the Magic Library — a place where every book glows with mystery and wonder.
+          Unlock stories of dreams, fantasy, and ancient secrets waiting just for you.
+        </p>
+        <div className="flex justify-center gap-4 flex-wrap">
+          <Image
+            src="/lib1.jpg"
+            alt="Magical Library"
+            width={350}
+            height={230}
+            className="rounded-2xl shadow-xl hover:scale-105 transition-transform"
+          />
+          <Image
+            src="/lib2.jpg"
+            alt="Books of Light"
+            width={350}
+            height={230}
+            className="rounded-2xl shadow-xl hover:scale-105 transition-transform"
+          />
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+      </section>
+
+      {/* About Section */}
+      <section className="bg-white/10 text-center py-10 px-6 mx-4 mt-10 rounded-2xl">
+        <h2 className="text-3xl font-semibold mb-4">About Magic Library</h2>
+        <p className="max-w-2xl mx-auto text-lg">
+          The <span className="text-yellow-300 font-bold">Magic Library</span> is a dream project by{" "}
+          <span className="font-bold text-pink-300">Samra Manak</span>. 
+          It celebrates the beauty of knowledge, stories, and imagination. 
+          Here, every book holds a spark of magic, and every reader becomes a dreamer.
+        </p>
+        <div className="mt-6 flex justify-center">
           <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
+            src="/books.jpg"
+            alt="Magic Books"
+            width={400}
+            height={250}
+            className="rounded-2xl shadow-2xl"
           />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        </div>
+      </section>
+
+      {/* Contact Section */}
+      <section className="text-center py-10">
+        <h2 className="text-3xl font-semibold mb-4">Contact Me</h2>
+        <p className="text-lg mb-4">
+          Want to visit the Magic Library or share your favorite spellbook?
+        </p>
+        <p className="text-xl font-bold text-yellow-300">📞 | Samra Manak</p>
+        <div className="flex justify-center mt-6">
           <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
+            src="/boo.jpg"
+            alt="Contact Magic"
+            width={350}
+            height={230}
+            className="rounded-xl shadow-lg"
           />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="text-center py-6 mt-10 bg-white/10 rounded-t-2xl">
+        <p className="text-sm">© 2025 Magic Library by Samra Manak</p>
       </footer>
     </div>
   );
